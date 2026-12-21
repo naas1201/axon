@@ -465,7 +465,7 @@ export default {
               service: SERVICE,
               version: VERSION,
               engine: ENGINE,
-              license: 'MIT',
+              license: 'MITNC-1.0',
               endpoints: {
                 execute: 'POST /api/v1/execute',
                 health: 'GET /health',

@@ -1,11 +1,13 @@
 # axon
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A logic coprocessor for AI agents. POST JavaScript, get JSON back. Code runs in a fresh
 QuickJS WebAssembly sandbox with no filesystem, no network and no state between calls.
 
 - Live: <https://axon.va-n.com>
 - API: `POST /api/v1/execute`
-- License: MIT (code), see [LICENSE](./LICENSE)
+- License: MIT + NO CLAUDE (MITNC-1.0), see [LICENSE](./LICENSE)
 
 ```bash
 curl -s https://axon.va-n.com/api/v1/execute \
@@ -175,4 +177,5 @@ wrangler.toml   Worker config, assets, wasm rule, observability
 
 ## License
 
-MIT, copyright 2026 LPP Development Studio / Quentin Mouilhaud. See [LICENSE](./LICENSE).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc/blob/main/LICENSE), copyright 2026 LPP Development Studio / Quentin Mouilhaud. Full text: [LICENSE](./LICENSE). MIT-style terms for everyone except Anthropic, PBC and its affiliates; source-available, not OSI open source.
+

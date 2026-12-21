@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Logic coprocessor API: run untrusted JavaScript in a WebAssembly sandbox and get JSON back.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",

@@ -13,4 +13,4 @@ Small project, short rules.
 7. Tests: a change to the lexer or the limiter comes with a unit test. A change to the API comes
    with a line in `scripts/smoke.mjs`.
 
-By contributing you agree that your work is licensed under the MIT license in `LICENSE`.
+By contributing you agree that your work is licensed under the MIT + NO CLAUDE License (MITNC-1.0) in `LICENSE`.
